@@ -13,7 +13,7 @@ My journey in Information Technology has led me to develop a passion for cyberse
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
 | Firewall and VPN Configuration         | <a href="https://github.com/Dimphoehrens99-dot/Firewall-and-VPN-Configuration">Firewall & VPN Lab</a>|
-| Network Security Monitoring | <a href="https://google.com">Detection Lab</a>|
+| Network Security Monitoring | <a href="https://github.com/Dimphoehrens99-dot/Network-Security-Scanning">Network Monitoring</a>|
 | Virus Creation      | SOC Automation Lab|
 | Ransomware Attack     | SOC Automation Lab|
 | Incident Response Planning and Execution      | SOC Automation Lab|
