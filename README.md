@@ -9,7 +9,6 @@ I have a profound interest in Ethical hacking, Penetration Testing and Securing 
 My journey in Information Technology has led me to develop a passion for cybersecurity, and I am now eager to gain hands-on experience, specifically aiming to get an Internship as a Tier 1 (Security Operations Center) SOC Analyst where I can learn and enhance the skills I have acquired.
 
 ## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
@@ -18,7 +17,6 @@ My journey in Information Technology has led me to develop a passion for cyberse
 | Incident Response Planning and Execution      | SOC Automation Lab|
 
 ## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
 
 ### Network
 <div>
