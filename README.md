@@ -15,9 +15,9 @@ My journey in Information Technology has led me to develop a passion for cyberse
 | Firewall and VPN Configuration         | <a href="https://github.com/Dimphoehrens99-dot/Firewall-and-VPN-Configuration">Firewall & VPN Lab</a>|
 | Network Security Monitoring | <a href="https://github.com/Dimphoehrens99-dot/Network-Security-Scanning">Network Monitoring</a>|
 | Virus Creation      | <a href="https://github.com/Dimphoehrens99-dot/Virus-Simulation">Virus Lab</a> |
-| Ransomware Attack     | <a href="https://github.com/Dimphoehrens99-dot/Ransomware-Simulation">Ransomware Lab</a> |
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
+| Ransomware      | <a href="https://github.com/Dimphoehrens99-dot/Ransomware-Simulation">Ransomware Lab</a> |
+| Privilege Escalation     | SOC Automation Lab|
+| Keylogger Simulation      | SOC Automation Lab|
 
 ## Tools
 
@@ -47,3 +47,5 @@ My journey in Information Technology has led me to develop a passion for cyberse
 - Network Security Monitoring
 - Virus Creation
 - Ransomware Attack
+- Privilege Escalation
+- Keylogger
