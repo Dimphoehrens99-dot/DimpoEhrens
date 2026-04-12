@@ -16,7 +16,7 @@ My journey in Information Technology has led me to develop a passion for cyberse
 | Network Security Monitoring | <a href="https://github.com/Dimphoehrens99-dot/Network-Security-Scanning">Network Monitoring</a>|
 | Virus Creation      | <a href="https://github.com/Dimphoehrens99-dot/Virus-Simulation">Virus Lab</a> |
 | Ransomware      | <a href="https://github.com/Dimphoehrens99-dot/Ransomware-Simulation">Ransomware Lab</a> |
-| Privilege Escalation     | SOC Automation Lab|
+| Privilege Escalation     | <a href="https://github.com/Dimphoehrens99-dot/Privilege-Escalation-Lab">Privilege Escalation Lab</a>|
 | Keylogger Simulation      | SOC Automation Lab|
 
 ## Tools
